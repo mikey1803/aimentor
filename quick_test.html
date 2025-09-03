@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath AI - Quick Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        .test-box { padding: 20px; border: 1px solid #ddd; margin: 10px 0; border-radius: 8px; }
+        .sample-text { background: #f5f5f5; padding: 15px; border-radius: 5px; margin: 10px 0; }
+        button { background: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; margin: 5px; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 CareerPath AI - Quick Integration Test</h1>
+        
+        <div class="test-box">
+            <h2>🎯 Sample Resume Text (Copy and Paste)</h2>
+            <div class="sample-text">
+                Rahul Kumar - Software Engineer<br>
+                Experience: 3 years in JavaScript, React, Python, Node.js<br>
+                Skills: Web development, API design, Machine Learning, SQL, AWS<br>
+                Education: B.Tech Computer Science from IIT<br>
+                Projects: Built e-commerce platform, ML recommendation system, Mobile app<br>
+                Location: Bangalore, India<br>
+                Looking for: Senior Developer or Data Science roles
+            </div>
+            <button onclick="copyText()">📋 Copy Sample Text</button>
+        </div>
+
+        <div class="test-box">
+            <h2>📊 Expected Results</h2>
+            <p><strong>✅ Should show automatically:</strong></p>
+            <ul>
+                <li>💰 Salary: ₹7,00,000 - ₹12,00,000</li>
+                <li>🎯 5+ Job matches with 85-95% scores</li>
+                <li>✅ Green skills: JavaScript, React, Python, Machine Learning</li>
+                <li>⚠️ Red gaps: Advanced DevOps, System Design, Leadership</li>
+                <li>📈 Career progression to Senior/Tech Lead</li>
+            </ul>
+        </div>
+
+        <div class="test-box">
+            <h2>🧪 Test Links</h2>
+            <button onclick="window.open('http://localhost:5174/analyzer', '_blank')">🔬 Open Resume Analyzer</button>
+            <button onclick="window.open('http://localhost:5174', '_blank')">🏠 Open Main App</button>
+            <button onclick="window.open('http://localhost:5174/chat', '_blank')">💬 Open Chat</button>
+        </div>
+
+        <div class="test-box">
+            <h2>🔧 Backend Status</h2>
+            <button onclick="checkBackend()">🩺 Check Backend Health</button>
+            <div id="backend-status" style="margin-top: 10px;"></div>
+        </div>
+
+        <div class="test-box">
+            <h2>🎯 Quick Test Instructions</h2>
+            <ol>
+                <li>Click "Copy Sample Text" above</li>
+                <li>Click "Open Resume Analyzer"</li>
+                <li>Paste the text in the textarea</li>
+                <li>Click "Get Automatic Job Matches + Salary in INR"</li>
+                <li>Watch the magic happen! 🎉</li>
+            </ol>
+        </div>
+    </div>
+
+    <script>
+        function copyText() {
+            const text = `Rahul Kumar - Software Engineer
+Experience: 3 years in JavaScript, React, Python, Node.js
+Skills: Web development, API design, Machine Learning, SQL, AWS
+Education: B.Tech Computer Science from IIT
+Projects: Built e-commerce platform, ML recommendation system, Mobile app
+Location: Bangalore, India
+Looking for: Senior Developer or Data Science roles`;
+            
+            navigator.clipboard.writeText(text).then(() => {
+                alert('✅ Sample resume text copied! Now open the Resume Analyzer and paste it.');
+            });
+        }
+
+        async function checkBackend() {
+            const statusDiv = document.getElementById('backend-status');
+            statusDiv.innerHTML = 'Checking...';
+            
+            try {
+                const response = await fetch('http://localhost:3001/api/health');
+                if (response.ok) {
+                    const data = await response.json();
+                    statusDiv.innerHTML = `<span style="color: green;">✅ Backend Running: ${data.service}</span>`;
+                } else {
+                    statusDiv.innerHTML = '<span style="color: orange;">⚠️ Backend Issue - Using Mock Data</span>';
+                }
+            } catch (error) {
+                statusDiv.innerHTML = '<span style="color: orange;">⚠️ Backend Offline - Using Mock Data (Demo Still Works!)</span>';
+            }
+        }
+
+        // Auto-check backend on load
+        checkBackend();
+    </script>
+</body>
+</html>

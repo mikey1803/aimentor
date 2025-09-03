@@ -1,0 +1,27 @@
+{
+  "name": "careerpath-backend",
+  "version": "1.0.0",
+  "main": "final_server.js",
+  "scripts": {
+    "start": "node final_server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "brain.js": "^2.0.0-beta.24",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "ml-matrix": "^6.12.1",
+    "multer": "^2.0.2",
+    "natural": "^8.1.0",
+    "pdf-poppler": "^0.2.1",
+    "pdf2pic": "^3.2.0",
+    "pdfjs-dist": "^5.4.149",
+    "sentiment": "^5.0.2"
+  },
+  "description": "1. Get Gemini API key from [Google AI Studio](https://makersuite.google.com/app/apikey)\r 2. Add your API key to `.env` file:\r    ```\r    GEMINI_API_KEY=your-actual-api-key-here\r    ```\r 3. Start the server:\r    ```bash\r    npm start\r    ```",
+  "devDependencies": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

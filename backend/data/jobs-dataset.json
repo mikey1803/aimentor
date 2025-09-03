@@ -1,0 +1,84 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Data Scientist",
+      "experience_level": "Mid",
+      "required_skills": ["Python", "Machine Learning", "Statistics", "SQL", "Pandas", "NumPy", "Scikit-learn", "Data Visualization"],
+      "nice_to_have": ["Deep Learning", "TensorFlow", "AWS", "Docker"],
+      "salary_range": "$80k - $120k",
+      "growth_rate": "22%",
+      "description": "Analyze complex data to help companies make better decisions"
+    },
+    {
+      "id": 2,
+      "title": "Frontend Developer",
+      "experience_level": "Junior",
+      "required_skills": ["JavaScript", "React", "HTML", "CSS", "Git", "Responsive Design"],
+      "nice_to_have": ["TypeScript", "Next.js", "Tailwind CSS", "Redux"],
+      "salary_range": "$60k - $90k",
+      "growth_rate": "13%",
+      "description": "Build user interfaces and web applications"
+    },
+    {
+      "id": 3,
+      "title": "Backend Developer",
+      "experience_level": "Mid",
+      "required_skills": ["Node.js", "Express", "MongoDB", "SQL", "REST APIs", "Git"],
+      "nice_to_have": ["Docker", "AWS", "Redis", "GraphQL"],
+      "salary_range": "$70k - $110k",
+      "growth_rate": "15%",
+      "description": "Develop server-side applications and APIs"
+    },
+    {
+      "id": 4,
+      "title": "AI/ML Engineer",
+      "experience_level": "Senior",
+      "required_skills": ["Python", "TensorFlow", "PyTorch", "Machine Learning", "Deep Learning", "MLOps", "Docker"],
+      "nice_to_have": ["Kubernetes", "AWS SageMaker", "Computer Vision", "NLP"],
+      "salary_range": "$100k - $150k",
+      "growth_rate": "25%",
+      "description": "Build and deploy machine learning models in production"
+    },
+    {
+      "id": 5,
+      "title": "Cloud Engineer",
+      "experience_level": "Mid",
+      "required_skills": ["AWS", "Docker", "Kubernetes", "Linux", "Terraform", "CI/CD"],
+      "nice_to_have": ["Azure", "GCP", "Monitoring", "Security"],
+      "salary_range": "$85k - $125k",
+      "growth_rate": "18%",
+      "description": "Design and manage cloud infrastructure"
+    },
+    {
+      "id": 6,
+      "title": "DevOps Engineer",
+      "experience_level": "Mid",
+      "required_skills": ["Docker", "Kubernetes", "CI/CD", "Linux", "Git", "Monitoring"],
+      "nice_to_have": ["AWS", "Terraform", "Ansible", "Security"],
+      "salary_range": "$75k - $115k",
+      "growth_rate": "20%",
+      "description": "Automate deployment and infrastructure management"
+    },
+    {
+      "id": 7,
+      "title": "Product Manager",
+      "experience_level": "Senior",
+      "required_skills": ["Product Strategy", "User Research", "Data Analysis", "Communication", "Agile", "Project Management"],
+      "nice_to_have": ["SQL", "A/B Testing", "Design Thinking", "Technical Knowledge"],
+      "salary_range": "$90k - $140k",
+      "growth_rate": "10%",
+      "description": "Drive product strategy and coordinate development teams"
+    },
+    {
+      "id": 8,
+      "title": "Cybersecurity Analyst",
+      "experience_level": "Mid",
+      "required_skills": ["Network Security", "Risk Assessment", "Incident Response", "Security Tools", "Linux"],
+      "nice_to_have": ["Ethical Hacking", "Cloud Security", "Compliance", "Python"],
+      "salary_range": "$70k - $105k",
+      "growth_rate": "28%",
+      "description": "Protect organizations from cyber threats"
+    }
+  ]
+}
